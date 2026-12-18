@@ -14,15 +14,15 @@
 		"activityBarTop.activeBorder":"#5593F7",
 		"activityBar.foreground": "#E4E4E48D",
 		"activityBarBadge.background": "#5593F7",
-		"activityBarBadge.foreground": "#FFFFFF",
+		"activityBarBadge.foreground": "#131720",
 		"badge.background": "#5593F7",
-		"badge.foreground": "#FFFFFF",
+		"badge.foreground": "#131720",
 		"breadcrumb.activeSelectionForeground": "#E4E4E4EB",
 		"breadcrumb.background": "#1C1C1C",
 		"breadcrumb.foreground": "#E4E4E48D",
 		"breadcrumbPicker.background": "#212121",
 		"button.background": "#5593F7",
-		"button.foreground": "#FFFFFF",
+		"button.foreground": "#131720",
 		"button.hoverBackground": "#3D82F0",
 		"button.secondaryBackground": "#626262",
 		"button.secondaryForeground": "#E4E4E4EB",
@@ -259,16 +259,16 @@
 	"semanticHighlighting": true,
 	"semanticTokenColors": {
 		"enumMember": {
-			"foreground": "#F2F2F2"
+			"foreground": "#d6d6dd"
 		},
 		"variable.constant": {
-			"foreground": "#F2F2F2"
+			"foreground": "#82D2CE"
 		},
 		"variable.defaultLibrary": {
-			"foreground": "#F2F2F2"
+			"foreground": "#d6d6dd"
 		},
 		"variable.defaultLibrary.globalScope": {
-			"foreground": "#F2F2F2"
+			"foreground": "#CCCCCC"
 		},
 		"class.typeHint": "#82d2ce",
 		"variable.declaration.readonly:cpp": "#CCCCCC",
@@ -276,11 +276,11 @@
 		"variable.readonly:cpp": "#CCCCCC",
 		"variable.readonly:c": "#CCCCCC",
 		"method.declaration": {
-			"foreground": "#F2F2F2",
+			"foreground": "#efb080",
 			"fontStyle": "bold"
 		},
 		"entity.name.function": {
-			"foreground": "#F2F2F2"
+			"foreground": "#EBC88D"
 		},
 		"function.builtin": "#82d2ce",
 		"class.builtin": "#82d2ce",
@@ -288,7 +288,7 @@
 		"support.variable.property": "#AAA0FA",
 		"class.decorator.builtin:python": "#a8cc7c",
 		"function.declaration": {
-			"foreground": "#F2F2F2",
+			"foreground": "#efb080",
 			"fontStyle": "bold"
 		},
 		"operatorOverload": "#CCCCCC",
@@ -299,23 +299,23 @@
 		"type:cpp": "#87c3ff",
 		"function": "#ebc88d",
 		"function:cpp": {
-			"foreground": "#F2F2F2",
+			"foreground": "#E4E4E4EB",
 			"fontStyle": "bold"
 		},
 		"class:python": {
-			"foreground": "#F2F2F2",
+			"foreground": "#ebc88d",
 			"fontStyle": ""
 		},
 		"*.decorator:python": {
-			"foreground": "#F2F2F2",
+			"foreground": "#a8cc7c",
 			"fontStyle": ""
 		},
 		"method:python": {
-			"foreground": "#F2F2F2",
+			"foreground": "#ebc88d",
 			"fontStyle": ""
 		},
 		"method:cpp": {
-			"foreground": "#F2F2F2",
+			"foreground": "#87c3ff",
 			"fontStyle": ""
 		},
 		"selfParameter": "#cc7c8a",
@@ -326,7 +326,7 @@
 		"property.declaration:c": "#AAA0FA",
 		"type:c": "#87c3ff",
 		"function:c": {
-			"foreground": "#F2F2F2",
+			"foreground": "#E4E4E4EB",
 			"fontStyle": "bold"
 		},
 		"property:c": "#AAA0FA",
