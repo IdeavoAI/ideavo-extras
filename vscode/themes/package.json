@@ -2,9 +2,11 @@
   "name": "ideavo-themes",
   "displayName": "ideavo-themes",
   "description": "themes for Ideavo IDE.",
-  "version": "0.0.1",
+  "version": "0.0.3",
+  "publisher": "ideavo-ai",
+  "license": "MIT",
   "engines": {
-    "vscode": "^1.105.1"
+    "vscode": "^1.103.1"
   },
   "categories": [
     "Themes"
