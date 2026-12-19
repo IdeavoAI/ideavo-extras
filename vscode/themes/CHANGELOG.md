@@ -6,6 +6,14 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [0.0.3]
+
+### Changed
+- Dark and light themes use the Ideavo app colors
+
+### Added
+- The light theme covers every color setting the dark theme does
+
 ### Added
 - **Light Theme** (`ideavo-light-color-theme.json`)
 
